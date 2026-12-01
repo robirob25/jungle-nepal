@@ -37,6 +37,137 @@ const enPath = getLocalizedPath(Astro.url, 'en');
 
 const frUrl = `https://junglenepal.com${frPath.endsWith('/') || frPath.endsWith('.html') ? frPath : frPath + '/'}`;
 const enUrl = `https://junglenepal.com${enPath.endsWith('/') || enPath.endsWith('.html') ? enPath : enPath + '/'}`;
+
+const globalGraphSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://junglenepal.com/#website",
+      "url": isEn ? "https://junglenepal.com/en/" : "https://junglenepal.com/",
+      "name": "Jungle Nepal Adventure",
+      "alternateName": isEn
+        ? ["Jungle Nepal", "Nepal Wildlife Safari - Jungle Nepal Adventure"]
+        : ["Jungle Nepal", "Safari au Népal - Jungle Nepal Adventure"],
+      "inLanguage": isEn ? "en-US" : "fr-FR",
+      "publisher": {
+        "@id": "https://junglenepal.com/#organization"
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://junglenepal.com/#organization",
+      "name": "Jungle Nepal Adventure",
+      "legalName": "Jungle Nepal Adventure Pvt. Ltd.",
+      "url": isEn ? "https://junglenepal.com/en/" : "https://junglenepal.com/",
+      "logo": "https://junglenepal.com/assets/logo_nav_white.png",
+      "image": "https://junglenepal.com/assets/original_site/tigre_bardia.webp",
+      "description": isEn
+        ? "Native Franco-Nepali ethical wildlife safari and expedition operator in Nepal. Leading specialist for walking Bengal tiger tracking in Bardia National Park and one-horned rhino safaris in Chitwan with certified indigenous Tharu master trackers. Official Collectif MyWay member (Atout France registration IM059190009)."
+        : "Agence locale franco-népalaise d'écotourisme et de safaris immersifs au Népal. Spécialiste n°1 du safari au Népal, du pistage à pied du tigre du Bengale à Bardia et de l'observation des rhinocéros unicornes à Chitwan avec maîtres pisteurs Tharu certifiés. Membre du Collectif MyWay (immatriculation Atout France IM059190009).",
+      "slogan": isEn
+        ? "Ethical wildlife jungle safaris and off-the-beaten-track Himalayan treks in small groups (4 to 10 guests)"
+        : "Safaris éthiques en jungle et treks hors des sentiers battus au Népal en micro-groupe (4 à 10 pers.)",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": isEn ? "Thakurdwara, Bardia National Park, Nepal" : "Thakurdwara, Parc national de Bardia, Népal"
+      },
+      "telephone": "+33695413227",
+      "email": "contact@junglenepal.com",
+      "taxID": "623537310",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": isEn ? "Atout France Travel Operator Registration (MYWAY SAS)" : "Immatriculation Atout France (MYWAY SAS)",
+          "value": "IM059190009"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Nepal Company Registrar",
+          "value": "384414/82/83"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "SIRET France",
+          "value": "91025797100010"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/jungle.nepal.adventure/",
+        "https://www.facebook.com/profile.php?id=61584840598638",
+        "https://www.youtube.com/watch?v=nApJul2Wgxo",
+        "https://fr.pinterest.com/junglenepaladventure/",
+        "https://v2.welcome.collectifmyway.com/verification/jungle-nepal-adventure"
+      ],
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Pawan Kumar Thapa",
+          "jobTitle": isEn
+            ? "Senior Native Tracker in Bardia, President of the Nature Guide Association (NAGA) & BBC Wildlife Guide"
+            : "Chef Pisteur natif de Bardia, Président de la Nature Guide Association (NAGA) & Guide BBC Wildlife",
+          "url": isEn ? "https://junglenepal.com/en/about/" : "https://junglenepal.com/a-propos/"
+        },
+        {
+          "@type": "Person",
+          "name": "Kiran Pokhrel",
+          "jobTitle": isEn
+            ? "Co-Founder & Eco-Tourism Pioneer in Nepal (20+ years field experience)"
+            : "Co-Fondateur & Pionnier de l'écotourisme au Népal (20 ans d'expérience)",
+          "url": isEn ? "https://junglenepal.com/en/about/" : "https://junglenepal.com/a-propos/"
+        },
+        {
+          "@type": "Person",
+          "name": "Robin Rozier",
+          "jobTitle": isEn
+            ? "Co-Founder & Expedition Coordinator"
+            : "Co-Fondateur & Coordinateur Voyageurs Francophones",
+          "url": isEn ? "https://junglenepal.com/en/about/" : "https://junglenepal.com/a-propos/"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Thakurdwara-09",
+        "addressLocality": "Bardia",
+        "addressRegion": "Lumbini",
+        "addressCountry": "NP"
+      },
+      "priceRange": "50€ - 4300€",
+      "areaServed": ["France", "Switzerland", "Belgium", "Canada", "Europe", "Worldwide"],
+      "knowsAbout": isEn
+        ? [
+            "Nepal Wildlife Safari",
+            "Bardia National Park Tiger Safari",
+            "Chitwan National Park Safari",
+            "On-foot Royal Bengal Tiger Tracking",
+            "Greater One-Horned Rhinoceros Observation",
+            "Wildlife Photography Safari Nepal",
+            "Suklaphanta National Park",
+            "Snow Leopard Expedition Nepal",
+            "Ethical Elephant-Free Eco-Tourism in Nepal"
+          ]
+        : [
+            "Safari au Népal",
+            "Safari Bardia Népal",
+            "Safari Chitwan Népal",
+            "Pistage tigre du Bengale à pied",
+            "Observation rhinocéros unicorne",
+            "Safari photo tigre",
+            "Parc national de Bardia",
+            "Parc national de Chitwan",
+            "Parc national de Suklaphanta",
+            "Expédition panthère des neiges",
+            "Écotourisme éthique au Népal sans éléphant captif"
+          ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "25",
+        "bestRating": "5"
+      }
+    }
+  ]
+};
 ---
 
 <!DOCTYPE html>
@@ -152,114 +283,7 @@ const enUrl = `https://junglenepal.com${enPath.endsWith('/') || enPath.endsWith(
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={image.startsWith('http') ? image : `https://junglenepal.com${image}`} />
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://junglenepal.com/#website",
-        "url": "https://junglenepal.com/",
-        "name": "Jungle Nepal Adventure",
-        "alternateName": ["Jungle Nepal", "Safari au Népal - Jungle Nepal Adventure"],
-        "inLanguage": ["fr-FR", "en-US"],
-        "publisher": {
-          "@id": "https://junglenepal.com/#organization"
-        }
-      },
-      {
-        "@type": "TravelAgency",
-        "@id": "https://junglenepal.com/#organization",
-        "name": "Jungle Nepal Adventure",
-        "legalName": "Jungle Nepal Adventure Pvt. Ltd.",
-        "url": "https://junglenepal.com/",
-        "logo": "https://junglenepal.com/assets/logo_nav_white.png",
-        "image": "https://junglenepal.com/assets/original_site/tigre_bardia.webp",
-        "description": "Agence locale franco-népalaise d'écotourisme et de safaris immersifs au Népal. Spécialiste n°1 du safari au Népal, du pistage à pied du tigre du Bengale à Bardia et de l'observation des rhinocéros unicornes à Chitwan avec maîtres pisteurs Tharu certifiés. Membre du Collectif MyWay (immatriculation Atout France IM059190009).",
-        "slogan": "Safaris éthiques en jungle et treks hors des sentiers battus au Népal en micro-groupe (4 à 10 pers.)",
-        "foundingLocation": {
-          "@type": "Place",
-          "name": "Thakurdwara, Parc national de Bardia, Népal"
-        },
-        "telephone": "+33695413227",
-        "email": "contact@junglenepal.com",
-        "taxID": "623537310",
-        "identifier": [
-          {
-            "@type": "PropertyValue",
-            "name": "Immatriculation Atout France (MYWAY SAS)",
-            "value": "IM059190009"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Nepal Company Registrar",
-            "value": "384414/82/83"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "SIRET France",
-            "value": "91025797100010"
-          }
-        ],
-        "sameAs": [
-          "https://www.instagram.com/jungle.nepal.adventure/",
-          "https://www.facebook.com/profile.php?id=61584840598638",
-          "https://www.youtube.com/watch?v=nApJul2Wgxo",
-          "https://fr.pinterest.com/junglenepaladventure/",
-          "https://v2.welcome.collectifmyway.com/verification/jungle-nepal-adventure"
-        ],
-        "founder": [
-          {
-            "@type": "Person",
-            "name": "Pawan Kumar Thapa",
-            "jobTitle": "Chef Pisteur natif de Bardia, Président de la Nature Guide Association (NAGA) & Guide BBC Wildlife",
-            "url": "https://junglenepal.com/a-propos/"
-          },
-          {
-            "@type": "Person",
-            "name": "Kiran Pokhrel",
-            "jobTitle": "Co-Fondateur & Pionnier de l'écotourisme au Népal (20 ans d'expérience)",
-            "url": "https://junglenepal.com/a-propos/"
-          },
-          {
-            "@type": "Person",
-            "name": "Robin Rozier",
-            "jobTitle": "Co-Fondateur & Coordinateur Voyageurs Francophones",
-            "url": "https://junglenepal.com/a-propos/"
-          }
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Thakurdwara-09",
-          "addressLocality": "Bardia",
-          "addressRegion": "Lumbini",
-          "addressCountry": "NP"
-        },
-        "priceRange": "50€ - 4300€",
-        "areaServed": ["France", "Switzerland", "Belgium", "Canada", "Europe", "Worldwide"],
-        "knowsAbout": [
-          "Safari au Népal",
-          "Safari Bardia Népal",
-          "Safari Chitwan Népal",
-          "Pistage tigre du Bengale à pied",
-          "Observation rhinocéros unicorne",
-          "Safari photo tigre",
-          "Parc national de Bardia",
-          "Parc national de Chitwan",
-          "Parc national de Suklaphanta",
-          "Expédition panthère des neiges",
-          "Écotourisme éthique au Népal sans éléphant captif"
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "reviewCount": "25",
-          "bestRating": "5"
-        }
-      }
-    ]
-  }
-  </script>
+  <script type="application/ld+json" set:html={JSON.stringify(globalGraphSchema)} />
 
   <!-- Deferred Lucide Icons (Self-Hosted Non-blocking) -->
   <script is:inline defer src="/assets/js/lucide.min.js"></script>
