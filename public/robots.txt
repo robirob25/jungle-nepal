@@ -34,6 +34,5 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://junglenepal.com/sitemap-index.xml
-Sitemap: https://junglenepal.com/sitemap.xml
 # LLM Structured Context: https://junglenepal.com/llms.txt
 # LLM Full Catalog Context: https://junglenepal.com/llms-full.txt

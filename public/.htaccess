@@ -34,6 +34,9 @@ Options -Indexes -MultiViews
     RewriteCond %{HTTP_HOST} ^(?:www\.)?safarinepal\.com$ [NC]
     RewriteRule ^(.*)$ https://junglenepal.com/safari-nepal/ [R=301,L]
 
+    # 301 Redirect legacy static sitemaps to Astro dynamic sitemap-index.xml
+    RewriteRule ^sitemap(_index)?\.xml$ https://junglenepal.com/sitemap-index.xml [R=301,L,NE]
+
     # 301 Redirect for legal terms & return policy (resolves 404 on conditions-generales)
     RewriteRule ^conditions-generales/?$ https://junglenepal.com/mentions-legales/ [R=301,L,NE]
     RewriteRule ^en/terms-and-conditions/?$ https://junglenepal.com/en/legal-mentions/ [R=301,L,NE]

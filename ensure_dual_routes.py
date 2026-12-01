@@ -22,7 +22,7 @@ for root, dirs, files in os.walk(dist):
         if f.endswith('.html'):
             fpath = os.path.join(root, f)
             fname = f[:-5]
-            if fname == 'index':
+            if fname == 'index' or fname.startswith('google'):
                 continue
             
             sub_dir = os.path.join(root, fname)
