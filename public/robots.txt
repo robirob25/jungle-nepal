@@ -1,5 +1,8 @@
 User-agent: *
 Disallow: /cdn-cgi/
+Disallow: /admin/
+Disallow: /admin_old/
+Disallow: /app/
 Allow: /
 
 # AI Answer Engines & LLM Crawlers (Explicitly Allowed for AEO Citation)
