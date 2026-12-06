@@ -20,12 +20,12 @@
       "relax": 1,
       "nightlife": 0
     },
-    "overview": "Our most demanding and rewarding safari expedition, entirely dedicated to passionate wildlife photographers, naturalists, and big cat trackers. 15 intensive days exploring Chitwan, Bardia, and the remote grasslands of Suklaphanta targeting Bengal tigers, leopards, one-horned rhinos, and rare marsh deer.",
+    "overview": "Our most demanding and rewarding safari expedition, entirely dedicated to passionate wildlife photographers, naturalists, and big cat trackers. 15 intensive days exploring Chitwan, Bardia, and the remote grasslands of Shuklaphanta targeting Bengal tigers, leopards, one-horned rhinos, and rare marsh deer.",
     "highlights": [
       "The premier expedition for dedicated wildlife photographers and apex predator enthusiasts.",
       "5 full days of intensive foot tracking in Bardia National Park with master trackers Pawan & Kiran.",
       "Dawn-to-dusk ground-level hides along waterholes and Geruwa River sandbanks.",
-      "Additional wildlife exploration across the open savannas and marshes of Suklaphanta National Park."
+      "Additional wildlife exploration across the open savannas and marshes of Shuklaphanta National Park."
     ],
     "images": [
       "/assets/drive_photos/julien_leopard_indien.webp",
@@ -87,17 +87,17 @@
       },
       {
         "day": 11,
-        "title": "Day 11 – Drive to Suklaphanta National Park (3 Hours)",
-        "desc": "Drive west to Nepal's Far West frontier: Suklaphanta National Park, home to the world's largest herd of swamp deer (Barasingha) and a thriving tiger population. Settle into our local safari camp."
+        "title": "Day 11 – Drive to Shuklaphanta National Park (3 Hours)",
+        "desc": "Drive west to Nepal's Far West frontier: Shuklaphanta National Park, home to the world's largest herd of swamp deer (Barasingha) and a thriving tiger population. Settle into our local safari camp."
       },
       {
         "day": 12,
-        "title": "Day 12 – Full-Day Jeep Safari in Suklaphanta",
-        "desc": "Explore the vast savannah grasslands of Suklaphanta by open jeep. Spot hundreds of swamp deer, wild boars, jackals, and track Bengal tigers across open vistas."
+        "title": "Day 12 – Full-Day Jeep Safari in Shuklaphanta",
+        "desc": "Explore the vast savannah grasslands of Shuklaphanta by open jeep. Spot hundreds of swamp deer, wild boars, jackals, and track Bengal tigers across open vistas."
       },
       {
         "day": 13,
-        "title": "Day 13 – Second Day of Safari & Birding in Suklaphanta",
+        "title": "Day 13 – Second Day of Safari & Birding in Shuklaphanta",
         "desc": "Intensive morning and afternoon safaris exploring Rani Tal lake, elephant trails, and grassland swamps. Exceptional birdlife and predator sightings."
       },
       {
@@ -119,10 +119,10 @@
     "duration_en": "15 Days",
     "group_size_en": "Small group 4 to 10 explorers",
     "badge_en": "🐅 Safari & Big Cats",
-    "overview_en": "Our most demanding and rewarding safari expedition, entirely dedicated to passionate wildlife photographers, naturalists, and big cat trackers. 15 intensive days exploring Chitwan, Bardia, and the remote grasslands of Suklaphanta targeting Bengal tigers, leopards, one-horned rhinos, and rare marsh deer.",
+    "overview_en": "Our most demanding and rewarding safari expedition, entirely dedicated to passionate wildlife photographers, naturalists, and big cat trackers. 15 intensive days exploring Chitwan, Bardia, and the remote grasslands of Shuklaphanta targeting Bengal tigers, leopards, one-horned rhinos, and rare marsh deer.",
     "highlights_en": [
       "Maximum field hours: dawn-to-dusk tracking with elite native wildlife spotters",
-      "Exploration of 3 premier wildlife sanctuaries: Chitwan, Bardia, and Suklaphanta",
+      "Exploration of 3 premier wildlife sanctuaries: Chitwan, Bardia, and Shuklaphanta",
       "Strategic river hides, watchtowers (machans), and riverside waiting posts",
       "Unrivaled photographic opportunities under optimal natural lighting"
     ],
@@ -138,9 +138,9 @@
     "destinations": [
       "bardia",
       "chitwan",
-      "suklaphanta"
+      "shuklaphanta"
     ],
-    "destination_badge": "Bardia & Suklaphanta • Grand Wildlife Safari"
+    "destination_badge": "Bardia & Shuklaphanta • Grand Wildlife Safari"
   },
   {
     "slug": "nepal-sauvage",

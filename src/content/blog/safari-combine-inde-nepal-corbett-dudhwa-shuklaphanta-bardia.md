@@ -1,6 +1,6 @@
 ---
-title: "Safari combiné Inde & Népal : Corbett, Dudhwa, Suklaphanta & Bardia"
-description: "Itinéraire safari combiné Inde-Népal : traversez le corridor transfrontalier du Teraï entre Jim Corbett, Dudhwa, Suklaphanta et Bardia. Guide logistique."
+title: "Safari combiné Inde & Népal : Corbett, Dudhwa, Shuklaphanta & Bardia"
+description: "Itinéraire safari combiné Inde-Népal : traversez le corridor transfrontalier du Teraï entre Jim Corbett, Dudhwa, Shuklaphanta et Bardia. Guide logistique."
 pubDate: 2026-10-07
 category: "Guides des parcs & comparatifs"
 readTime: "14 min"
@@ -13,7 +13,7 @@ Pour les passionnés de grande faune sauvage et les photographes animaliers du m
 
 Dans cette bande de terre coincée entre les contreforts de l'Himalaya et les plaines gangétiques s'étire le **Teraï Arc Landscape (TAL)**, le corridor biologique le plus précieux et le plus spectaculaire de la planète pour la conservation du tigre du Bengale, de l'éléphant d'Asie et du rhinocéros unicorne.
 
-Plutôt que de cantonner son voyage aux célèbres parcs indiens du Rajasthan ou aux circuits classiques de Katmandou, concevoir un **safari combiné Inde et Népal par voie terrestre** permet de vivre une épopée animalière continue à travers quatre sanctuaires d'exception : **Jim Corbett**, **Dudhwa**, **Suklaphanta** et **Bardia**.
+Plutôt que de cantonner son voyage aux célèbres parcs indiens du Rajasthan ou aux circuits classiques de Katmandou, concevoir un **safari combiné Inde et Népal par voie terrestre** permet de vivre une épopée animalière continue à travers quatre sanctuaires d'exception : **Jim Corbett**, **Dudhwa**, **Shuklaphanta** et **Bardia**.
 
 Comment articuler cet itinéraire transfrontalier d'exception ? Quelles sont les formalités de passage de frontière et la complémentarité des paysages ? Suivez notre feuille de route experte conçue pour un périple de 14 à 18 jours.
 
@@ -26,7 +26,7 @@ Combiner l'Inde et le Népal ne constitue pas une simple redite paysagère. Chaq
 Ce grand périple relie quatre réserves majeures aux caractères très complémentaires :
 - **Jim Corbett (Inde) :** Paysages minéraux grandioses de collines, gorges rocheuses et lit de la rivière Ramganga, explorés en jeep 4x4.
 - **Dudhwa (Inde) :** Forêts de Sal profondes et marécages humides protégeant tigres, rhinocéros et hardes de barasinghas.
-- **Suklaphanta (Népal) :** Immenses savanes ouvertes sauvages, refuge de la plus grande concentration de cerfs des marais au monde, à l'écart de tout flux touristique.
+- **Shuklaphanta (Népal) :** Immenses savanes ouvertes sauvages, refuge de la plus grande concentration de cerfs des marais au monde, à l'écart de tout flux touristique.
 - **Bardia (Népal) :** Forêt primaire préservée et fleuve Karnali, royaume du safari 100% à pied et des affûts au sol face au tigre.
 
 ### 1. Jim Corbett National Park (Uttarakhand, Inde)
@@ -35,8 +35,8 @@ Créé en 1936 sous le nom de Hailey National Park, Corbett est le plus ancien p
 ### 2. Dudhwa National Park (Uttar Pradesh, Inde)
 Situé directement contre la frontière népalaise, Dudhwa est un joyau méconnu du grand public international. Avec ses forêts humides de Sal et ses marais profonds, le parc abrite une population vigoureuse de tigres, des rhinocéros réintroduits et d'importantes hardes de cerfs des marais (*Barasingha*).
 
-### 3. Suklaphanta National Park (Far-West, Népal)
-Dès le passage de la frontière, Suklaphanta surprend par sa topographie : 54 km² de savanes herbeuses ininterrompues (les *Phantas*). C'est le sanctuaire mondial numéro un du cerf des marais (plus de 2 200 individus) et l'habitat de prédilection de la rarissime outarde du Bengale. L'atmosphère y est d'une sauvagerie totale, vierge de tout tourisme de masse.
+### 3. Shuklaphanta National Park (Far-West, Népal)
+Dès le passage de la frontière, Shuklaphanta surprend par sa topographie : 54 km² de savanes herbeuses ininterrompues (les *Phantas*). C'est le sanctuaire mondial numéro un du cerf des marais (plus de 2 200 individus) et l'habitat de prédilection de la rarissime outarde du Bengale. L'atmosphère y est d'une sauvagerie totale, vierge de tout tourisme de masse.
 
 ### 4. Bardia National Park (Lumbini / Teraï Ouest, Népal)
 L'apothéose du périple. À Bardia, la densité de tigres du Bengale est la plus forte du pays (125 individus recensés). Mais son atout maître reste l'autorisation légale du **safari à pied** avec deux pisteurs natifs Tharu. Après les journées en jeep en Inde, approcher le grand félin au ras du sol sur les bancs de galets de la Karnali offre un contraste émotionnel saisissant.
@@ -51,8 +51,8 @@ Cet itinéraire fluide minimise les temps de route et optimise les créneaux d'a
 - **Jours 2 à 4 : Jim Corbett (Zone de Dhikala / Bijrani)** – 3 jours complets de safaris matin et après-midi en jeep 4x4.
 - **Jour 5 : Corbett &rarr; Dudhwa National Park** – Trajet routier pittoresque à travers les plaines agricoles de l'Uttar Pradesh (~6-7h). Installation en lodge forestier.
 - **Jours 6 & 7 : Immersion à Dudhwa & Kishanpur** – Pistes forestières et zones humides, observation des rhinocéros et hardes de barasinghas.
-- **Jour 8 : Dudhwa &rarr; Passage de frontière terrestre &rarr; Suklaphanta (Népal)** – Traversée du poste frontière de Banbasa / Gadda Chowki. Accueil par l'équipe népalaise de Jungle Nepal Adventure. Nuit à Mahendranagar.
-- **Jours 9 & 10 : Exploration de Suklaphanta National Park** – Safaris en jeep dans les vastes prairies ouvertes, affût aux lacs Rani Tal et observation des outardes.
+- **Jour 8 : Dudhwa &rarr; Passage de frontière terrestre &rarr; Shuklaphanta (Népal)** – Traversée du poste frontière de Banbasa / Gadda Chowki. Accueil par l'équipe népalaise de Jungle Nepal Adventure. Nuit à Mahendranagar.
+- **Jours 9 & 10 : Exploration de Shuklaphanta National Park** – Safaris en jeep dans les vastes prairies ouvertes, affût aux lacs Rani Tal et observation des outardes.
 - **Jour 11 : Route panoramique vers Bardia National Park** – Traversée de la plaine du Teraï sur la Mahendra Highway (~3h30). Arrivée à Thakurdwara, installation dans notre écolodge.
 - **Jours 12 à 14 : Bardia – 3 jours complets de pistage à pied & affûts** – Pistage du tigre du Bengale, des éléphants sauvages et rhinocéros avec Pawan et nos maîtres pisteurs Tharu.
 - **Jour 15 : Bardia &rarr; Vol intérieur Nepalgunj &rarr; Katmandou** – Transfert aéroport (2h), vol domestique de 50 min vers la capitale. Soirée libre à Thamel.
@@ -68,7 +68,7 @@ Le passage de frontière s'effectue en quatre étapes simples et bien rodées :
 1. **Poste d'immigration indien (Banbasa) :** Vérification des passeports et tamponnage de la sortie du territoire indien.
 2. **Traversée du pont de Sharada :** Franchissement du barrage historique au-dessus du fleuve Mahakali en rickshaw traditionnel.
 3. **Poste d'immigration népalais (Gadda Chowki) :** Obtention du visa touristique népalais sur place (*Visa on Arrival*).
-4. **Accueil Jungle Nepal :** Prise en charge immédiate par votre chauffeur privé népalais pour un transfert de 15 minutes jusqu'au lodge de Suklaphanta.
+4. **Accueil Jungle Nepal :** Prise en charge immédiate par votre chauffeur privé népalais pour un transfert de 15 minutes jusqu'au lodge de Shuklaphanta.
   <ol class="space-y-3 text-xs text-slate-700 !mt-0 !pl-0">
     <li class="flex items-start gap-3">
       <span class="w-6 h-6 rounded-full bg-emerald-700 text-white font-bold flex items-center justify-center shrink-0 text-xs">1</span>
@@ -84,7 +84,7 @@ Le passage de frontière s'effectue en quatre étapes simples et bien rodées :
     </li>
     <li class="flex items-start gap-3">
       <span class="w-6 h-6 rounded-full bg-emerald-700 text-white font-bold flex items-center justify-center shrink-0 text-xs">4</span>
-      <span><strong>Prise en charge Jungle Nepal :</strong> Accueil direct par votre équipe et transfert privé vers Suklaphanta (15 min).</span>
+      <span><strong>Prise en charge Jungle Nepal :</strong> Accueil direct par votre équipe et transfert privé vers Shuklaphanta (15 min).</span>
     </li>
   </ol>
 </div>
@@ -104,10 +104,10 @@ Les véhicules commerciaux immatriculés en Inde ne peuvent pas librement opére
 
 ## 4. Comparatif pratique : Inde vs Népal
 
-| Critère | Parcs d'Inde (Corbett / Dudhwa) | Parcs du Népal (Suklaphanta / Bardia) |
+| Critère | Parcs d'Inde (Corbett / Dudhwa) | Parcs du Népal (Shuklaphanta / Bardia) |
 | :--- | :--- | :--- |
 | **Mode de safari** | Jeep 4x4 fermée / ouverte uniquement sur pistes | **Safari à pied autorisé**, affûts au sol et jeeps |
-| **Fréquentation** | Forte à Corbett (quotas stricts de véhicules) | **Très faible à Bardia, quasi nulle à Suklaphanta** |
+| **Fréquentation** | Forte à Corbett (quotas stricts de véhicules) | **Très faible à Bardia, quasi nulle à Shuklaphanta** |
 | **Ressenti terrain** | Safari structuré, balisé et minuté | **Aventure pure, silence total et traque naturelle** |
 | **Photographie** | Excellente depuis les véhicules surélevés | **Exceptionnelle au ras du sol sous angle naturel** |
 | **Éthique animale** | Encadrement strict par les Forest Departments | **Zéro safari à dos d'éléphant, respect absolu** |

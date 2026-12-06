@@ -24,7 +24,7 @@ STATIC_ROUTES = [
     ("destinations", "destinations", "0.9", "weekly"),
     ("destinations/bardia", "destinations/bardia", "0.9", "weekly"),
     ("destinations/chitwan", "destinations/chitwan", "0.9", "weekly"),
-    ("destinations/suklaphanta", "destinations/suklaphanta", "0.9", "weekly"),
+    ("destinations/shuklaphanta", "destinations/shuklaphanta", "0.9", "weekly"),
     ("destinations/annapurna", "destinations/annapurna", "0.8", "weekly"),
     ("destinations/katmandou", "destinations/katmandou", "0.8", "weekly"),
     ("safari-nepal", "safari-nepal", "0.95", "weekly"),

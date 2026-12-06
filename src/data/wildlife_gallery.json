@@ -179,7 +179,7 @@
     "file": "/assets/curated_gallery/deer_pair_savanna.webp",
     "title": "Cerfs des marais (Barasingha)",
     "desc": "Duo aux aguets dans les prairies dorées du Terai",
-    "location": "Parc national de Suklaphanta",
+    "location": "Parc national de Shuklaphanta",
     "category": "mammiferes",
     "aspect": 0.5625
   },
@@ -211,7 +211,7 @@
     "file": "/assets/curated_gallery/rollier_indien_perche.webp",
     "title": "Rollier indien (Indian Roller)",
     "desc": "Oiseau sacré aux teintes pastel et bleu ciel en affût",
-    "location": "Plaines de Suklaphanta",
+    "location": "Plaines de Shuklaphanta",
     "category": "oiseaux",
     "aspect": 1.2503052503052503
   },
@@ -331,7 +331,7 @@
     "file": "/assets/curated_gallery/nilgaut_male_taureau_bleu.webp",
     "title": "Taureau bleu (Mâle Nilgaut adulte)",
     "desc": "Impressionnant mâle adulte à la robe bleutée et barbiche noire",
-    "location": "Parc national de Suklaphanta",
+    "location": "Parc national de Shuklaphanta",
     "category": "mammiferes",
     "aspect": 0.5615234375
   },
@@ -347,7 +347,7 @@
     "file": "/assets/curated_gallery/rollier_indien_branche_morte.webp",
     "title": "Rollier indien sur branche haute",
     "desc": "Oiseau aux teintes saphir et améthyste sur fond épuré",
-    "location": "Plaines de Suklaphanta",
+    "location": "Plaines de Shuklaphanta",
     "category": "oiseaux",
     "aspect": 1.7777777777777777
   },
@@ -371,7 +371,7 @@
     "file": "/assets/curated_gallery/trio_vautours_arbre_mort.webp",
     "title": "Trio de Vautours en vigie",
     "desc": "Trois grands nécrophages veillant au sommet d'un arbre sec",
-    "location": "Plaines de Suklaphanta & Bardia",
+    "location": "Plaines de Shuklaphanta & Bardia",
     "category": "oiseaux",
     "aspect": 0.5625
   },
@@ -395,7 +395,7 @@
     "file": "/assets/curated_gallery/elanion_blanc_vol_pique.webp",
     "title": "Élanion blanc en piqué",
     "desc": "Plumage blanc immaculé et serres déployées dans le ciel d'azur",
-    "location": "Plaines ouvertes de Suklaphanta",
+    "location": "Plaines ouvertes de Shuklaphanta",
     "category": "oiseaux",
     "aspect": 1.7808695652173914
   },
