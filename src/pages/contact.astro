@@ -412,6 +412,9 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
 
     // Always notify the user clearly
     if (sent) {
+      if (typeof window.trackGoogleAdsLead === 'function') {
+        window.trackGoogleAdsLead('contact_form_fr', 1.0);
+      }
       if (form) form.reset();
       if (successBox) {
         successBox.classList.remove('hidden');

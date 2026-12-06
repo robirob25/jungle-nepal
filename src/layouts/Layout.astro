@@ -197,7 +197,8 @@ const globalGraphSchema = {
   )}
   <link rel="preload" href="/assets/logo.webp" as="image" type="image/webp">
 
-  <!-- Google tag (gtag.js) - Google Analytics 4 (Deferred on interaction/idle for 100/100 Core Web Vitals) -->
+  <!-- Google tag (gtag.js) - Google Analytics 4 + Google Ads Conversion Tracking -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18512714690"></script>
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -205,23 +206,23 @@ const globalGraphSchema = {
     gtag('config', 'G-VZNY16DX6Y', {
       send_page_view: true
     });
-    if (typeof window !== 'undefined') {
-      var gtagLoaded = false;
-      function loadGtag() {
-        if (gtagLoaded) return;
-        gtagLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-VZNY16DX6Y';
-        document.head.appendChild(s);
-      }
-      ['scroll', 'pointerdown', 'touchstart', 'keydown'].forEach(function(evt) {
-        window.addEventListener(evt, loadGtag, { once: true, passive: true });
+    gtag('config', 'AW-18512714690');
+    window.trackGoogleAdsLead = function(leadSource, valueEur) {
+      if (typeof gtag !== 'function') return;
+      var val = (typeof valueEur === 'number' && !isNaN(valueEur) && valueEur > 0) ? valueEur : 1.0;
+      gtag('event', 'generate_lead', {
+        event_category: 'lead',
+        event_label: leadSource || 'form_submit',
+        value: val,
+        currency: 'EUR',
+        page_location: window.location.href
       });
-      window.addEventListener('load', function() {
-        setTimeout(loadGtag, 5500);
-      }, { once: true });
-    }
+      gtag('event', 'conversion', {
+        send_to: 'AW-18512714690/McQ0CP275qsdEMK3xvtE',
+        value: val,
+        currency: 'EUR'
+      });
+    };
   </script>
 
   <link rel="canonical" href={canonicalUrl} />
@@ -814,7 +815,7 @@ const globalGraphSchema = {
 
           <!-- Submit Button -->
           <button type="submit" id="booking-submit-btn" class="w-full py-4 rounded-2xl bg-[#0e5c3e] hover:bg-[#09422b] text-white font-extrabold text-sm shadow-xl shadow-[#0e8354]/40 hover:scale-[1.01] active:scale-98 transition-all cursor-pointer text-center">
-            {isEn ? "Confirm & Send My Booking Inquiry →" : "Confirmer et envoyer ma demande de réservation →"}
+            {isEn ? "Request My Private Quote →" : "Envoyer ma demande de devis gratuit →"}
           </button>
 
           <p class="text-[11px] text-slate-500 text-center font-medium">
@@ -1150,14 +1151,18 @@ const globalGraphSchema = {
       }
 
       if (isSuccess) {
+        if (typeof window.trackGoogleAdsLead === 'function') {
+          var numericTotal = parseFloat(String(totalVal || '').replace(/[^\d.,]/g, '').replace(',', '.')) || 1.0;
+          window.trackGoogleAdsLead('tour_booking_form:' + (tourName || 'circuit'), numericTotal);
+        }
         if (form) form.reset();
         if (successBox) successBox.classList.remove('hidden');
         if (btn) {
-          btn.innerHTML = isEn ? '✓ Booking request sent successfully!' : '✓ Demande de réservation transmise avec succès !';
+          btn.innerHTML = isEn ? '✓ Booking request sent successfully!' : '✓ Demande de devis transmise avec succès !';
           btn.classList.add('bg-emerald-700');
           setTimeout(function() {
             closeTourBookingModal();
-            btn.innerHTML = isEn ? 'Confirm & Send My Booking Inquiry →' : 'Confirmer et envoyer ma demande de réservation →';
+            btn.innerHTML = isEn ? 'Request My Private Quote →' : 'Envoyer ma demande de devis gratuit →';
             btn.classList.remove('bg-emerald-700');
             btn.disabled = false;
           }, 3500);
@@ -1265,6 +1270,9 @@ const globalGraphSchema = {
       }
 
       if (isSuccess) {
+        if (typeof window.trackGoogleAdsLead === 'function') {
+          window.trackGoogleAdsLead('custom_tour_form', 1.0);
+        }
         if (form) form.reset();
         if (successBox) successBox.classList.remove('hidden');
         if (btn) {
