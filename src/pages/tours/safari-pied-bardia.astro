@@ -189,7 +189,7 @@ import Header from '../../components/Header.astro';
 
 
   <!-- TOP BAR PROMO -->
-  <aside class="bg-[#05281a] text-white text-[11px] sm:text-xs py-1.5 px-4 relative z-50 text-center border-b border-emerald-800/20" id="top-bar">
+  <aside class="bg-[#041d13] text-white text-[11px] sm:text-xs py-1.5 px-4 relative z-50 text-center border-b border-emerald-800/20" id="top-bar">
     <div class="max-w-7xl mx-auto flex items-center justify-between">
       <div class="flex-1 flex items-center justify-center gap-2 overflow-hidden whitespace-nowrap text-ellipsis">
         <span><strong class="text-amber-300">Immersion 100% sauvage</strong> à Bardia • Guides natifs certifiés & traque à pied</span>
@@ -395,7 +395,7 @@ import Header from '../../components/Header.astro';
                   id="toggle-guide-room-btn"
                   type="button" 
                   onclick="toggleGuideOption()" 
-                  class="w-full px-5 py-3 rounded-2xl font-black text-xs transition-all duration-200 cursor-pointer shadow-lg bg-[#0e8354] hover:bg-[#0c6d46] text-white flex items-center justify-center gap-2 active:scale-95"
+                  class="w-full px-5 py-3 rounded-2xl font-black text-xs transition-all duration-200 cursor-pointer shadow-lg bg-[#0e5c3e] hover:bg-[#09422b] text-white flex items-center justify-center gap-2 active:scale-95"
                 >
                   <span id="guide-room-btn-text">Ajouter l'option (+12€)</span>
                   <span id="guide-room-btn-icon">＋</span>
@@ -671,7 +671,7 @@ import Header from '../../components/Header.astro';
           <span class="text-xs font-black uppercase tracking-widest text-[#0e8354]">Poursuivre l'exploration</span>
           <h2 class="font-black text-2xl sm:text-3xl text-slate-950 tracking-tight mt-1">Autres séjours courts à Bardia</h2>
         </div>
-        <a href="/#prochains-departs" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0e8354] hover:text-[#0c6d46] hover:underline">
+        <a href="/#prochains-departs" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0e8354] hover:text-[#0e5c3e] hover:underline">
           <span>Voir tous les séjours au Népal</span>
           <span>→</span>
         </a>
@@ -949,7 +949,7 @@ import Header from '../../components/Header.astro';
         if (btnText) btnText.textContent = "Option sélectionnée (62€)";
         if (btnIcon) btnIcon.textContent = "✓";
         if (toggleBtn) {
-          toggleBtn.classList.remove('bg-[#0e8354]', 'hover:bg-[#0c6d46]');
+          toggleBtn.classList.remove('bg-[#0e8354]', 'hover:bg-[#09422b]');
           toggleBtn.classList.add('bg-amber-400', 'hover:bg-amber-500', 'text-slate-950');
         }
         if (ctaBtnText) ctaBtnText.textContent = "Réserver avec nuit chez Pawan (62 €) →";
@@ -957,7 +957,7 @@ import Header from '../../components/Header.astro';
         if (btnText) btnText.textContent = "Ajouter l'option (+12€)";
         if (btnIcon) btnIcon.textContent = "＋";
         if (toggleBtn) {
-          toggleBtn.classList.add('bg-[#0e8354]', 'hover:bg-[#0c6d46]');
+          toggleBtn.classList.add('bg-[#0e8354]', 'hover:bg-[#09422b]');
           toggleBtn.classList.remove('bg-amber-400', 'hover:bg-amber-500', 'text-slate-950');
         }
         if (ctaBtnText) ctaBtnText.textContent = "Réserver ce safari (50 €) →";

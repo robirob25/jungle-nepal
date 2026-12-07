@@ -30,7 +30,7 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
 >
 
   <!-- TOP PROMO BAR -->
-  <aside aria-label="Information banner" class="bg-gradient-to-r from-[#073021] via-[#0e5c3e] to-[#073021] text-white text-xs sm:text-[13px] py-2 px-3 sm:px-4 font-bold relative z-50 text-center border-b border-emerald-800/20 shadow-sm" id="top-bar">
+  <aside aria-label="Information banner" class="bg-gradient-to-r from-[#041d13] via-[#0e5c3e] to-[#041d13] text-white text-xs sm:text-[13px] py-2 px-3 sm:px-4 font-bold relative z-50 text-center border-b border-emerald-800/20 shadow-sm" id="top-bar">
     <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
       <div class="flex-1 flex items-center justify-center gap-1.5 text-center text-[11px] sm:text-xs">
         <span><strong class="text-amber-300">-100€</strong> on your Nov. 2027 trip with code <span class="bg-white/15 px-1.5 py-0.5 rounded text-amber-100 font-extrabold border border-amber-300/30 font-mono tracking-wider ml-1">JUNGLE100</span></span>
@@ -140,7 +140,7 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
             />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent lg:hidden"></div>
             <div class="absolute top-4 left-4">
-              <span class="px-3 py-1 rounded-full bg-[#134836] text-white font-extrabold text-xs uppercase tracking-wider shadow-lg border border-white/20">
+              <span class="px-3 py-1 rounded-full bg-[#0e5c3e] text-white font-extrabold text-xs uppercase tracking-wider shadow-lg border border-white/20">
                 ★ Featured
               </span>
             </div>
@@ -184,7 +184,7 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
 
               <a 
                 href={`/en/blog/${featuredPost.slug}/`} 
-                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#134836] hover:bg-[#0c3225] text-white font-black text-xs shadow-md transition-all group-hover:translate-x-1"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0e5c3e] hover:bg-[#09422b] text-white font-black text-xs shadow-md transition-all group-hover:translate-x-1"
               >
                 <span>Read guide</span>
                 <span>→</span>
@@ -217,7 +217,7 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
         <button 
           type="button" 
           onclick="filterByCategory('')" 
-          class="cat-pill active px-4 py-2 rounded-xl text-xs font-bold transition-all bg-[#134836] text-white shadow-sm border border-emerald-700/50 shrink-0 cursor-pointer" 
+          class="cat-pill active px-4 py-2 rounded-xl text-xs font-bold transition-all bg-[#0e5c3e] text-white shadow-sm border border-emerald-700/50 shrink-0 cursor-pointer" 
           data-cat=""
         >
           All ({posts.length})
@@ -311,14 +311,14 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
         <div class="w-12 h-12 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center mx-auto text-xl font-bold">🔍</div>
         <h4 class="text-base font-bold text-slate-800">No guides match your search</h4>
         <p class="text-xs text-slate-500">Try searching for "tiger", "bardia", "budget", "gear", or "chitwan".</p>
-        <button onclick="clearSearch()" class="px-4 py-2 rounded-xl bg-[#134836] text-white text-xs font-bold cursor-pointer hover:bg-emerald-800 transition-colors">
+        <button onclick="clearSearch()" class="px-4 py-2 rounded-xl bg-[#0e5c3e] text-white text-xs font-bold cursor-pointer hover:bg-emerald-800 transition-colors">
           Reset search
         </button>
       </div>
     </section>
 
     <!-- NEWSLETTER & CUSTOM QUOTE CTA -->
-    <section class="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#032317] via-[#053222] to-[#021810] text-white border border-emerald-500/20 shadow-2xl relative overflow-hidden">
+    <section class="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#041d13] via-[#09422b] to-[#041d13] text-white border border-emerald-500/20 shadow-2xl relative overflow-hidden">
       <div class="absolute -right-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none"></div>
       
       <div class="relative max-w-3xl space-y-6">
@@ -485,10 +485,10 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
       pills.forEach(function(pill) {
         var pillCat = pill.getAttribute('data-cat') || '';
         if (pillCat === category) {
-          pill.classList.add('bg-[#134836]', 'text-white', 'border-emerald-700/50');
+          pill.classList.add('bg-[#0e5c3e]', 'text-white', 'border-emerald-700/50');
           pill.classList.remove('bg-slate-100', 'text-slate-700', 'border-slate-200');
         } else {
-          pill.classList.remove('bg-[#134836]', 'text-white', 'border-emerald-700/50');
+          pill.classList.remove('bg-[#0e5c3e]', 'text-white', 'border-emerald-700/50');
           pill.classList.add('bg-slate-100', 'text-slate-700', 'border-slate-200');
         }
       });
