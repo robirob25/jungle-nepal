@@ -5,6 +5,8 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import SchemaOrg from '../../components/SchemaOrg.astro';
+import BlogRecommendedTourCard from '../../components/BlogRecommendedTourCard.astro';
+import { getRecommendedTourForPost, splitArticleHtmlAtTarget } from '../../utils/blogTourRecommender';
 import posts from '../../data/blog_posts.json';
 
 export async function getStaticPaths() {
@@ -28,6 +30,8 @@ const formattedDate = new Date(post.date).toLocaleDateString('fr-FR', {
 
 const frTargetUrl = getLocalizedPath(Astro.url, 'fr');
 const enTargetUrl = getLocalizedPath(Astro.url, 'en');
+const recommendedTour = getRecommendedTourForPost(post.slug, post.title, 'fr');
+const { before: contentBefore, after: contentAfter } = splitArticleHtmlAtTarget(post.content || '', 0.35);
 // Schema.org FAQ Extractor
 const faqs: { question: string; answer: string }[] = [];
 const h3Regex = /<h3[^>]*>(?:<strong[^>]*>)?(.*?)(?:<\/strong>)?<\/h3>[\s\S]*?<p[^>]*>(.*?)<\/p>/gi;
@@ -156,10 +160,18 @@ while ((match = h3Regex.exec(contentToSearch)) !== null) {
   <!-- MAIN ARTICLE BODY -->
   <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-12">
     
-    <!-- Rendered HTML Content with Elite Article Styling -->
+    <!-- Rendered HTML Content with Mid-Article Recommended Tour Card (~35%) -->
     <div class="article-content-body max-w-none">
-      <div set:html={post.content} />
+      <div set:html={contentBefore} />
     </div>
+
+    <BlogRecommendedTourCard tour={recommendedTour} lang="fr" />
+
+    {contentAfter && (
+      <div class="article-content-body max-w-none">
+        <div set:html={contentAfter} />
+      </div>
+    )}
 
     <!-- AUTHOR BIO BOX -->
     <div class="p-6 sm:p-8 bg-safari-50 rounded-3xl border border-slate-200/90 flex flex-col sm:flex-row items-center sm:items-start gap-6 shadow-sm">
