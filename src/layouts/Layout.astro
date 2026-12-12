@@ -519,9 +519,9 @@ const globalGraphSchema = {
             </div>
             <div>
               <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1">
-                {isEn ? "Last Name" : "Nom"} <span class="text-[#0e8354]">*</span>
+                {isEn ? "Last Name" : "Nom"} <span class="text-slate-400 font-medium normal-case tracking-normal">({isEn ? "optional" : "facultatif"})</span>
               </label>
-              <input type="text" id="custom-lastname" placeholder={isEn ? "Your last name" : "Votre nom"} required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
+              <input type="text" id="custom-lastname" placeholder={isEn ? "Your last name" : "Votre nom"} class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
             </div>
           </div>
 
@@ -531,13 +531,13 @@ const globalGraphSchema = {
               <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1">
                 {isEn ? "Email Address" : "Email de contact"} <span class="text-[#0e8354]">*</span>
               </label>
-              <input type="email" id="custom-email" placeholder="nom@email.com" required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
+              <input type="email" id="custom-email" placeholder={isEn ? "name@email.com" : "nom@email.com"} required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
             </div>
             <div>
               <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1">
-                {isEn ? "Phone / WhatsApp" : "Téléphone / WhatsApp"} <span class="text-[#0e8354]">*</span>
+                {isEn ? "Phone / WhatsApp" : "Téléphone / WhatsApp"} <span class="text-slate-400 font-medium normal-case tracking-normal">({isEn ? "optional" : "facultatif"})</span>
               </label>
-              <input type="tel" id="custom-phone" placeholder="+33 6 12 34 56 78" required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
+              <input type="tel" id="custom-phone" placeholder={isEn ? "+1 555 123 4567" : "+33 6 12 34 56 78"} class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
             </div>
           </div>
 
@@ -572,9 +572,9 @@ const globalGraphSchema = {
           <!-- Description des souhaits -->
           <div>
             <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1">
-              {isEn ? "Your Travel Wishes & Project Details" : "Vos envies & détails du projet"} <span class="text-[#0e8354]">*</span>
+              {isEn ? "Your Travel Wishes & Project Details" : "Vos envies & détails du projet"} <span class="text-slate-400 font-medium normal-case tracking-normal">({isEn ? "optional" : "facultatif"})</span>
             </label>
-            <textarea id="custom-notes" rows="3" placeholder={isEn ? "Preferred dates (e.g. February 2027), accommodation preference, walking pace, special wildlife interests..." : "Période envisagée (ex: Février 2027), type d'hébergement souhaité, rythme de marche, centres d'intérêt particuliers..."} required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all"></textarea>
+            <textarea id="custom-notes" rows="3" placeholder={isEn ? "Preferred dates (e.g. February 2027), accommodation preference, walking pace, special wildlife interests..." : "Période envisagée (ex: Février 2027), type d'hébergement souhaité, rythme de marche, centres d'intérêt particuliers..."} class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all"></textarea>
           </div>
 
           <!-- Option Vols Internationaux (Collectif MyWay) -->
@@ -668,13 +668,12 @@ const globalGraphSchema = {
             <!-- Date de départ souhaitée -->
             <div>
               <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1.5">
-                {isEn ? "Departure Date / Period" : "Date de départ souhaitée"} <span class="text-[#0e8354]">*</span>
+                {isEn ? "Departure Date / Period" : "Date de départ souhaitée"} <span class="text-slate-400 font-medium normal-case tracking-normal">({isEn ? "optional" : "facultatif"})</span>
               </label>
               <input 
                 type="text" 
                 id="booking-date-input" 
                 placeholder={isEn ? "e.g. November 2026, April 2027, or flexible" : "Ex: Novembre 2026, Avril 2027, ou dates flexibles"} 
-                required 
                 class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" 
               />
             </div>
@@ -763,9 +762,9 @@ const globalGraphSchema = {
             </div>
             <div>
               <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1">
-                {isEn ? "Last Name" : "Nom"} <span class="text-[#0e8354]">*</span>
+                {isEn ? "Last Name" : "Nom"} <span class="text-slate-400 font-medium normal-case tracking-normal">({isEn ? "optional" : "facultatif"})</span>
               </label>
-              <input type="text" id="booking-lastname" placeholder={isEn ? "Your last name" : "Votre nom"} required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
+              <input type="text" id="booking-lastname" placeholder={isEn ? "Your last name" : "Votre nom"} class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
             </div>
           </div>
 
@@ -774,13 +773,13 @@ const globalGraphSchema = {
               <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1">
                 {isEn ? "Email Address" : "Email de contact"} <span class="text-[#0e8354]">*</span>
               </label>
-              <input type="email" id="booking-email" placeholder="nom@email.com" required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
+              <input type="email" id="booking-email" placeholder={isEn ? "name@email.com" : "nom@email.com"} required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
             </div>
             <div>
               <label class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1">
-                {isEn ? "Phone / WhatsApp" : "Téléphone / WhatsApp"} <span class="text-[#0e8354]">*</span>
+                {isEn ? "Phone / WhatsApp" : "Téléphone / WhatsApp"} <span class="text-slate-400 font-medium normal-case tracking-normal">({isEn ? "optional" : "facultatif"})</span>
               </label>
-              <input type="tel" id="booking-phone" placeholder="+33 6 12 34 56 78" required class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
+              <input type="tel" id="booking-phone" placeholder={isEn ? "+1 555 123 4567" : "+33 6 12 34 56 78"} class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all" />
             </div>
           </div>
 
@@ -1096,7 +1095,7 @@ const globalGraphSchema = {
       }
 
       var config = window.currentBookingConfig || {};
-      var dateVal = (document.getElementById('booking-date-input') || {}).value || '';
+      var dateVal = ((document.getElementById('booking-date-input') || {}).value || '').trim() || (isEn ? 'Flexible dates' : 'Dates flexibles');
       var travelersVal = (document.getElementById('booking-travelers-select') || {}).value || '2';
       var isCamping = (document.getElementById('booking-modal-camping-checkbox') || {}).checked;
       var isFlights = (document.getElementById('booking-modal-flights-checkbox') || {}).checked;
@@ -1226,7 +1225,7 @@ const globalGraphSchema = {
       var checkedBoxes = document.querySelectorAll('input[name="custom_priority"]:checked');
       checkedBoxes.forEach(function(box) { priorities.push(box.value); });
 
-      if (!prenom || !nom || !email || !phone || !notes) {
+      if (!prenom || !email) {
         if (errorBox) {
           document.getElementById('custom-tour-error-text').textContent = isEn ? 'Please fill in all required fields (*).' : 'Veuillez remplir tous les champs obligatoires (*).';
           errorBox.classList.remove('hidden');

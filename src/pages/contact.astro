@@ -234,9 +234,9 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
             </div>
             <div>
               <label for="contact-lastname" class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1.5">
-                Nom <span class="text-[#0e8354]">*</span>
+                Nom <span class="text-slate-400 font-medium normal-case tracking-normal">(facultatif)</span>
               </label>
-              <input type="text" id="contact-lastname" placeholder="Votre nom" required class="w-full p-3.5 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all">
+              <input type="text" id="contact-lastname" placeholder="Votre nom" class="w-full p-3.5 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all">
             </div>
           </div>
 
@@ -250,9 +250,9 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
             </div>
             <div>
               <label for="contact-phone" class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1.5">
-                Téléphone / WhatsApp <span class="text-[#0e8354]">*</span>
+                Téléphone / WhatsApp <span class="text-slate-400 font-medium normal-case tracking-normal">(facultatif)</span>
               </label>
-              <input type="tel" id="contact-phone" placeholder="+33 6 12 34 56 78" required class="w-full p-3.5 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all">
+              <input type="tel" id="contact-phone" placeholder="+33 6 12 34 56 78" class="w-full p-3.5 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all">
             </div>
           </div>
 
@@ -286,9 +286,9 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
           <!-- Message -->
           <div>
             <label for="contact-message" class="block font-bold text-xs uppercase tracking-wider text-slate-700 mb-1.5">
-              Votre message / Précisions sur votre voyage <span class="text-[#0e8354]">*</span>
+              Votre message / Précisions sur votre voyage <span class="text-slate-400 font-medium normal-case tracking-normal">(facultatif)</span>
             </label>
-            <textarea id="contact-message" rows="4" placeholder="Décrivez vos envies particulières, vos questions sur la faune, la logistique, vos disponibilités..." required class="w-full p-3.5 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all"></textarea>
+            <textarea id="contact-message" rows="4" placeholder="Décrivez vos envies particulières, vos questions sur la faune, la logistique, vos disponibilités..." class="w-full p-3.5 rounded-2xl border border-slate-200 bg-slate-50/50 font-medium text-slate-900 focus:bg-white focus:ring-2 focus:ring-[#0e8354] focus:outline-none transition-all"></textarea>
           </div>
 
           <!-- Option Vols Internationaux (Collectif MyWay) -->
@@ -360,7 +360,7 @@ const enTargetUrl = getLocalizedPath(Astro.url, 'en');
     const period = (document.getElementById('contact-period')?.value || '').trim();
     const message = (document.getElementById('contact-message')?.value || '').trim();
 
-    if (!prenom || !nom || !email || !phone || !message) {
+    if (!prenom || !email) {
       if (errorBox) {
         document.getElementById('contact-error-text').textContent = 'Veuillez remplir tous les champs obligatoires (*).';
         errorBox.classList.remove('hidden');
