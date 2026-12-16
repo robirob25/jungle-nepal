@@ -64,7 +64,7 @@ $headers = [
     'X-Mailer: PHP/' . phpversion()
 ];
 
-$mailSent = @mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $htmlBody, implode("\r\n", $headers));
+$mailSent = @mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $htmlBody, implode("\r\n", $headers), '-f contact@junglenepal.com');
 
 // Server-side relay fallback (invisible to browsers/crawlers)
 $relaySuccess = false;
