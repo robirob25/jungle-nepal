@@ -322,8 +322,8 @@
 
       if (isSuccess) {
         if (typeof window.trackGoogleAdsLead === 'function') {
-          var numericTotal = parseFloat(String(totalVal || '').replace(/[^\d.,]/g, '').replace(',', '.')) || 1.0;
-          window.trackGoogleAdsLead('tour_booking_form:' + (tourName || 'circuit'), numericTotal);
+          var numericTotal = parseInt(String(totalVal || '').replace(/[^\d]/g, ''), 10) || 1.0;
+          window.trackGoogleAdsLead('tour_booking_form:' + ((config && config.title) || 'circuit'), numericTotal);
         }
         if (form) form.reset();
         if (successBox) successBox.classList.remove('hidden');
