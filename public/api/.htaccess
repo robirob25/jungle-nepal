@@ -2,7 +2,7 @@
 Options -Indexes
 
 # Deny direct access to config and log files
-<FilesMatch "^(stripe-config\.php|\.env.*|.*\.(jsonl|log))$">
+<FilesMatch "^(stripe-config\.php|mailer-config\.php|\.env.*|.*\.(jsonl|log))$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>
