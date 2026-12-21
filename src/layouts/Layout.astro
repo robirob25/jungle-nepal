@@ -646,20 +646,16 @@ const globalGraphSchema = {
     <div class="relative w-full max-w-2xl bg-white rounded-t-[28px] sm:rounded-[30px] shadow-[0_24px_70px_rgba(4,29,19,0.35)] border border-slate-200/80 overflow-hidden sm:my-auto max-h-[94vh] sm:max-h-[92vh] flex flex-col animate-in fade-in zoom-in-95 duration-200">
       
       <!-- Modal Header -->
-      <div class="relative bg-gradient-to-r from-[#041d13] via-[#09422b] to-[#041d13] text-white px-5 py-5 sm:px-7 sm:py-6 shrink-0">
+      <div class="relative bg-gradient-to-r from-[#041d13] via-[#09422b] to-[#041d13] text-white px-5 py-4 sm:px-7 sm:py-5 shrink-0">
         <button type="button" onclick="closeTourBookingModal()" class="absolute top-4 right-4 sm:top-5 sm:right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 flex items-center justify-center text-white text-sm font-bold transition-all hover:scale-105 active:scale-95 cursor-pointer z-10" aria-label={isEn ? "Close window" : "Fermer la fenêtre"}>
           ✕
         </button>
 
-        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-emerald-200 mb-2">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span>
-          {isEn ? "Free quote • No commitment" : "Devis gratuit • Sans engagement"}
-        </div>
         <h3 id="booking-modal-tour-title" class="text-lg sm:text-2xl font-black text-white tracking-tight leading-snug pr-10">
           {isEn ? "Ask About This Expedition" : "Demander un devis ou poser une question"}
         </h3>
         <p class="text-xs sm:text-[13px] text-slate-200/90 mt-1 font-medium leading-relaxed">
-          {isEn ? "Direct exchange with Robin and our local team. Personal reply within 24h." : "Échange direct avec Robin et notre équipe locale. Réponse personnalisée sous 24h."}
+          {isEn ? "Direct exchange with Robin and our local team. Personal reply within 24h, no commitment." : "Échange direct avec Robin et notre équipe locale. Réponse personnalisée sous 24h, sans engagement."}
         </p>
       </div>
 
@@ -815,12 +811,12 @@ const globalGraphSchema = {
           <div class="rounded-2xl bg-[#faf8f5] border border-[#0e8354]/20 px-4 py-3.5 sm:px-5 sm:py-4">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
               <div class="space-y-1">
-                <div class="flex flex-wrap items-center gap-2">
+                <div class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
                   <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0e5c3e]">
                     {isEn ? "Indicative Budget" : "Budget indicatif"}
                   </span>
                   <span class="text-[11px] font-medium text-slate-500">
-                    • {isEn ? "for" : "pour"} <span id="booking-modal-count-display" class="font-bold text-slate-700">2</span> <span id="booking-modal-count-label">{isEn ? "travelers" : "voyageurs"}</span>
+                    ({isEn ? "for" : "pour"} <span id="booking-modal-count-display" class="font-semibold text-slate-700">2</span> <span id="booking-modal-count-label">{isEn ? "travelers" : "voyageurs"}</span>)
                   </span>
                 </div>
                 <div class="flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-slate-600">
