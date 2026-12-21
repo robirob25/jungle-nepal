@@ -299,7 +299,7 @@
         date_depart_souhaitee: dateVal,
         nombre_voyageurs: travelersVal === '8' ? '8+ voyageurs' : travelersVal,
         [optionLabelKey]: optionLabelVal,
-        vols_internationaux: isFlights ? "OUI (Proposition avec vols souhaitée via MyWay)" : "NON (Vols gérés par le voyageur)",
+        vols_internationaux: isEn ? "" : (isFlights ? "OUI (Proposition avec vols souhaitée via MyWay)" : "NON (Vols gérés par le voyageur)"),
         budget_indicatif: totalVal,
         client_nom_complet: (firstname + ' ' + lastname).trim(),
         email: email,
@@ -423,7 +423,7 @@
         nombre_voyageurs: travelers,
         duree_estimee: duration,
         priorites_choisies: priorities.join(', '),
-        vols_internationaux: isFlightsCustom ? "OUI (Proposition avec vols souhaitée via MyWay)" : "NON (Vols gérés par le voyageur)",
+        vols_internationaux: isEn ? "" : (isFlightsCustom ? "OUI (Proposition avec vols souhaitée via MyWay)" : "NON (Vols gérés par le voyageur)"),
         details_du_projet: notes,
         date_envoi: new Date().toLocaleString(isEn ? 'en-US' : 'fr-FR')
       };
