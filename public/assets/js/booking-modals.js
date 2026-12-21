@@ -216,7 +216,6 @@
       var extraPerPerson = isCamping ? (config.campingPrice || 350) : 0;
       var pricePerPerson = basePrice + extraPerPerson;
       var total = pricePerPerson * travelers;
-      var deposit = Math.round(total * 0.3);
 
       function fmt(n) {
         return isEn ? n.toLocaleString('en-US') + ' €' : n.toLocaleString('fr-FR') + ' €';
@@ -237,13 +236,17 @@
       }
 
       var countDisplay = document.getElementById('booking-modal-count-display');
-      if (countDisplay) countDisplay.textContent = travelers;
+      if (countDisplay) countDisplay.textContent = travelers === 8 ? '8+' : String(travelers);
 
-      var depositDisplay = document.getElementById('booking-modal-deposit-display');
-      if (depositDisplay) depositDisplay.textContent = fmt(deposit);
+      var countLabel = document.getElementById('booking-modal-count-label');
+      if (countLabel) {
+        countLabel.textContent = isEn
+          ? (travelers === 1 ? 'traveler' : 'travelers')
+          : (travelers === 1 ? 'voyageur' : 'voyageurs');
+      }
 
       var totalDisplay = document.getElementById('booking-modal-total-display');
-      if (totalDisplay) totalDisplay.textContent = fmt(total);
+      if (totalDisplay) totalDisplay.textContent = (travelers === 8 ? (isEn ? 'From ' : 'Dès ') : '') + fmt(total);
     };
 
     window.handleTourBookingSubmit = async function(e) {
@@ -262,7 +265,7 @@
 
       if (btn) {
         btn.disabled = true;
-        btn.innerHTML = isEn ? 'Transmitting booking request...' : 'Transmission de votre réservation en cours...';
+        btn.innerHTML = isEn ? 'Sending your quote request...' : 'Envoi de votre demande en cours...';
       }
 
       var config = window.currentBookingConfig || {};
@@ -277,7 +280,6 @@
       var notes = (document.getElementById('booking-notes') || {}).value || '';
       
       var totalVal = (document.getElementById('booking-modal-total-display') || {}).textContent || '';
-      var depositVal = (document.getElementById('booking-modal-deposit-display') || {}).textContent || '';
 
       var optionLabelKey = config.optionType === 'comfort' 
         ? 'option_chambre_individuelle_single' 
@@ -287,20 +289,19 @@
         : (config.optionType === 'drawing' ? "NON (Sans option dessin)" : "NON (Hébergement standard)");
 
       var payload = {
-        _subject: (isEn ? "New Booking Inquiry: " : "Nouvelle Réservation Circuit: ") + (config.title || "Séjour"),
+        _subject: (isEn ? "New Quote Inquiry: " : "Demande de devis circuit : ") + (config.title || "Séjour"),
         _template: "table",
         _captcha: "false",
         _honey: "",
         _replyto: email,
-        type_demande: "Réservation Expédition Circuit",
+        type_demande: "Demande de devis circuit",
         circuit: config.title || "Circuit Jungle Nepal",
         date_depart_souhaitee: dateVal,
-        nombre_inscrits: travelersVal,
+        nombre_voyageurs: travelersVal === '8' ? '8+ voyageurs' : travelersVal,
         [optionLabelKey]: optionLabelVal,
         vols_internationaux: isFlights ? "OUI (Proposition avec vols souhaitée via MyWay)" : "NON (Vols gérés par le voyageur)",
-        estimation_prix_total: totalVal,
-        acompte_30_pourcent: depositVal,
-        client_nom_complet: firstname + ' ' + lastname,
+        budget_indicatif: totalVal,
+        client_nom_complet: (firstname + ' ' + lastname).trim(),
         email: email,
         telephone_whatsapp: phone,
         remarques_demandes: notes,
@@ -328,11 +329,11 @@
         if (form) form.reset();
         if (successBox) successBox.classList.remove('hidden');
         if (btn) {
-          btn.innerHTML = isEn ? '✓ Booking request sent successfully!' : '✓ Demande de devis transmise avec succès !';
+          btn.innerHTML = isEn ? '✓ Quote request sent!' : '✓ Demande de devis transmise avec succès !';
           btn.classList.add('bg-emerald-700');
           setTimeout(function() {
             closeTourBookingModal();
-            btn.innerHTML = isEn ? 'Request My Private Quote →' : 'Envoyer ma demande de devis gratuit →';
+            btn.innerHTML = isEn ? 'Send My Free Quote Request →' : 'Envoyer ma demande de devis gratuit →';
             btn.classList.remove('bg-emerald-700');
             btn.disabled = false;
           }, 3500);
