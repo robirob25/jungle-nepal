@@ -32,14 +32,28 @@
       var campingPrice = (config && config.campingPrice) || 350;
 
       if (!title) {
-        var bookingWidget = document.getElementById('booking-widget');
-        if (bookingWidget) {
-          var h3 = bookingWidget.querySelector('h3');
-          if (h3) title = h3.textContent.trim();
+        var dayWidgetForTitle = document.querySelector('.day-tour-booking-widget');
+        if (dayWidgetForTitle && dayWidgetForTitle.getAttribute('data-tour-title')) {
+          title = dayWidgetForTitle.getAttribute('data-tour-title').trim();
+        }
+        if (!title) {
+          var bookingWidget = document.getElementById('booking-widget');
+          if (bookingWidget) {
+            var h3 = bookingWidget.querySelector('h3');
+            if (h3) title = h3.textContent.trim();
+          }
         }
         if (!title) {
           var h1 = document.querySelector('h1');
           if (h1) title = h1.textContent.trim();
+        }
+      }
+
+      if (!basePrice) {
+        var dayWidget = document.querySelector('.day-tour-booking-widget');
+        if (dayWidget && dayWidget.getAttribute('data-base-price')) {
+          var dayParsed = parseInt(dayWidget.getAttribute('data-base-price'), 10);
+          if (dayParsed > 0) basePrice = dayParsed;
         }
       }
 
